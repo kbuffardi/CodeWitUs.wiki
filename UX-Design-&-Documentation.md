@@ -39,4 +39,4 @@ The additional tutorials will be shown below the featured tutorial, under the la
    * Initially populated by all `Interests` that have at least one `Tutorial` associated with it that also has a concept matching the current **Concept selector**. If there are multiple available, select one randomly
    * When a user changes the selection, the **Featured Tutorial** should update to reflect the current **Concept AND Interest** selection. If there are multiple `Tutorials` available that match both the concept and interest, then choose the newest-created Tutorial available.
 
-When both dropdowns have been selected, the *featured tutorial* (biggest thumbnail, creator's name and photo, tutorial title, listed concepts and interests) as the 
+When both dropdowns have been selected, the *featured tutorial* (biggest thumbnail, creator's name and photo, tutorial title, listed concepts and interests) as the newest tutorial (most recently created) that matches both selections.
