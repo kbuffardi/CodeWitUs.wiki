@@ -35,7 +35,7 @@ We have a workaround by running `tabularasa.sh` which deletes the `yarn.lock` fi
 
 ## Error
 
-When using "docker-compose up" on Windows OS, we can get the following error:
+When using `docker-compose up` on Windows OS, we can get the following error:
 
 ```
 codewitus-web-1  | standard_init_linux.go:228: exec user process caused: no such file or directory
@@ -44,4 +44,4 @@ codewitus-web-1 exited with code 1
 
 ## Solution
 
-Use dos2unix to convert "entrypoint.sh" from Linux encoding to Windows. If you use VS Code, you can do this by clicking on the bottom right on "CRLF" and change it to "LF".
+Use dos2unix to convert `entrypoint.sh` from Linux encoding to Windows. If you use VS Code, you can do this by clicking on the bottom right on `CRLF` and change it to `LF`.
