@@ -29,7 +29,7 @@ codewitus-web-1  | error Found 1 errors.
 
 ## Solution
 
-We have a workaround by running `tabularasa.sh` which deletes the `yarn.lock` file.
+We have a workaround by running `tabularasa.sh` which deletes the `yarn.lock` file. **Note**: `tabularasa.sh` rebuilds the container as a blank slate (tabula rasa).
 
 # Linux no file/dir error on Windows
 
@@ -45,3 +45,17 @@ codewitus-web-1 exited with code 1
 ## Solution
 
 Use dos2unix to convert `entrypoint.sh` from Linux encoding to Windows. If you use VS Code, you can do this by clicking on the bottom right on `CRLF` and change it to `LF`.
+
+# Cannot start service db
+
+When running `docker-compose up`, the following error message (or similar) is produced, which prevents the container from running.
+
+## Error 
+```
+Starting codewitus_db_1 ... error
+
+ERROR: for codewitus_db_1  Cannot start service db: driver failed programming external connectivity on endpoint codewitus_db_1 (bab44778dfb1ef330daf151496500faf9c87e603844684c687270cb7b836d65b): Error starting userland proxy: listen tcp4 0.0.0.0:5432: bind: address already in use
+
+ERROR: for db  Cannot start service db: driver failed programming external connectivity on endpoint codewitus_db_1 (bab44778dfb1ef330daf151496500faf9c87e603844684c687270cb7b836d65b): Error starting userland proxy: listen tcp4 0.0.0.0:5432: bind: address already in use
+ERROR: Encountered errors while bringing up the project.
+```
