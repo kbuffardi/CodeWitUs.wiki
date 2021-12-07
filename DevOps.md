@@ -48,7 +48,7 @@ Use dos2unix to convert `entrypoint.sh` from Linux encoding to Windows. If you u
 
 # Cannot start service db
 
-When running `docker-compose up`, the following error message (or similar) is produced, which prevents the container from running.
+When running `docker-compose up`, the following error message (or similar) is produced, which prevents the container from running. This error is replicated on Linux Mint 20.
 
 ## Error 
 ```
@@ -59,3 +59,13 @@ ERROR: for codewitus_db_1  Cannot start service db: driver failed programming ex
 ERROR: for db  Cannot start service db: driver failed programming external connectivity on endpoint codewitus_db_1 (bab44778dfb1ef330daf151496500faf9c87e603844684c687270cb7b836d65b): Error starting userland proxy: listen tcp4 0.0.0.0:5432: bind: address already in use
 ERROR: Encountered errors while bringing up the project.
 ```
+
+## Solution
+
+The port is already active, in this case `5432`. To kill the process using the port, use the following command:
+
+```shell
+sudo lsof -ti:5432 | xargs sudo kill -9
+```
+
+After doing so, the port should be available for use so try running the container again.
