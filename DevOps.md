@@ -69,3 +69,18 @@ sudo lsof -ti:5432 | xargs sudo kill -9
 ```
 
 After doing so, the port should be available for use so try running the container again.
+
+# pg_stat_tmp/global.stat Permission denied
+
+## Error
+
+When launching the Docker container, there are numerous errors and warnings including:
+
+```
+could not open statistics file "pg_stat_tmp/global.stat": Permission denied
+```
+And they seem to repeat endlessly.
+
+## Solution
+
+First, terminate the process (using `Ctrl+C`). Run your command again without the `sudo` command. For example, `sudo sh tabularasa.sh` may cause the error, but `sh tabularasa.sh` should not.
