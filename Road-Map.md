@@ -33,6 +33,7 @@ Project details
     - “video/home” is the HTTP URL path
     - “video#home” is the controller action so the request is dispatched to the video controller’s home action
     - Ruby on Rails Documentation on routing: [https://guides.rubyonrails.org/routing.html](https://guides.rubyonrails.org/routing.html)
+
     
     | HTTP Verb | Path | Controller#Action | Purpose |
     | --- | --- | --- | --- |
