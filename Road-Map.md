@@ -9,15 +9,15 @@ Most Files in the Root Directory are for CI/CD
 
 examples: 
 
-- [Dockerfile](https://github.com/kbuffardi/CodeWitUs/blob/primary/Dockerfile) - **/Dockerfile**
-- [Docker-compose.yml](https://github.com/kbuffardi/CodeWitUs/blob/primary/docker-compose.yml) **- /docker-compose.yaml**
-- [entrypoint.sh](https://github.com/kbuffardi/CodeWitUs/blob/primary/entrypoint.sh) - **/entrypoint.sh**
-- [tabularasa.sh](https://github.com/kbuffardi/CodeWitUs/blob/primary/tabularasa.sh) - script for removing db backup and moves existing **/[tabularasa.sh](https://github.com/ihernandez4466/CodeWitUs/blob/primary/tabularasa.sh)**
+- [Dockerfile](https://github.com/kbuffardi/CodeWitUs/blob/primary/Dockerfile)
+- [Docker-compose.yml](https://github.com/kbuffardi/CodeWitUs/blob/primary/docker-compose.yml)
+- [entrypoint.sh](https://github.com/kbuffardi/CodeWitUs/blob/primary/entrypoint.sh)
+- [tabularasa.sh](https://github.com/kbuffardi/CodeWitUs/blob/primary/tabularasa.sh) - script for removing db backup and moves existing
 
 Project details
 
-- [Gemfile](https://github.com/kbuffardi/CodeWitUs/blob/primary/Gemfile) - contains projects gems **- /Gemfile**
-- [package.json](https://github.com/kbuffardi/CodeWitUs/blob/primary/Gemfile) - contains dependencies - **/package.json**
+- [Gemfile](https://github.com/kbuffardi/CodeWitUs/blob/primary/Gemfile) - contains projects gems
+- [package.json](https://github.com/kbuffardi/CodeWitUs/blob/primary/Gemfile) - contains dependencies
 
 ### Routes
 
