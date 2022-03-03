@@ -3,13 +3,10 @@
 
 ******Documentation is in progress******
 
-### Navigation
 
 Most Files in the Root Directory are for CI/CD 
 
 examples: 
-
-(files have links attached)
 
 - [Dockerfile](https://github.com/kbuffardi/CodeWitUs/blob/primary/Dockerfile) - **/Dockerfile**
 - [Docker-compose.yml](https://github.com/kbuffardi/CodeWitUs/blob/primary/docker-compose.yml) **- /docker-compose.yaml**
