@@ -28,7 +28,7 @@ How to generate a unit test
 
 - Unit Tests are automatically generated when controllers are generated with the file format **/test/fixtures/<controllerName>_test.rb**
 
-How to generate a system test ****
+How to generate a system test
 
 `rails generate system_test <testName>`
 
