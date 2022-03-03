@@ -35,7 +35,7 @@ Project details
     - Ruby on Rails Documentation on routing: [https://guides.rubyonrails.org/routing.html](https://guides.rubyonrails.org/routing.html)
 
     
-    | HTTP Verb | Path | Controller#Action | Purpose |
+    | HTTP Verb | URL Path | Controller#Action | Purpose |
     | --- | --- | --- | --- |
     | GET | / | application#home | application’s landing page |
     | GET | /with/:userid | creator#profile |  |
