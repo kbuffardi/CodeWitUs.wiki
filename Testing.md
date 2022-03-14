@@ -72,3 +72,11 @@ System tests allow test user interactions with your application, running tests i
     ```
     
     Now, we could theoretically create a test that can query or manipulated these dummy records using any CRUD (**C**reate, **R**ead, **U**pdate, and **D**elete) methods
+
+## Issues Encountered
+Since the docker container is dynamic, after rebuilding a new container, running tests in interactive mode will sometimes not recognize new changes added within that instance the first time.
+
+In this case, you must exit interactive (ensure the container is still running) and run tests from the command line using this command:
+`docker-compose exec web rails test`
+
+After this, you should see your test changes applied and can now run commands regularly in interactive mode
