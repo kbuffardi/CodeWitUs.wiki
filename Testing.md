@@ -76,7 +76,7 @@ System tests allow test user interactions with your application, running tests i
 ## Issues Encountered
 Since the docker container is dynamic, after rebuilding a new container, running tests in interactive mode will sometimes not recognize new changes added within that instance the first time.
 
-In this case, you must exit interactive (ensure the container is still running) and run tests from the command line using this command:
+In this case, you must exit interactive mode (ensure the container is still running) and run tests from the command line using this command:
 `docker-compose exec web rails test`
 
 After this, you should see your test changes applied and can now run commands regularly in interactive mode
