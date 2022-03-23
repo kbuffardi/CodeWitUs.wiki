@@ -42,6 +42,7 @@ Project details
     
     - View for controller - **/app/views/static/index.html.erb**
     - Test for controller - **/test/controllers/application_controller**
+
     
     | HTTP Verb | Path | Controller#Action | Purpose |
     | --- | --- | --- | --- |
