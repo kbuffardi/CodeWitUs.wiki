@@ -1,15 +1,12 @@
-# Road Map
-
 # Navigating through Code w/us
 
 ******Documentation is in progress******
-
-### Navigation
 
 Most Files in the Root Directory are for CI/CD 
 
 examples: 
 
+(files have links attached)
 
 - [Dockerfile](https://github.com/kbuffardi/CodeWitUs/blob/primary/Dockerfile) - **/Dockerfile**
 - [Docker-compose.yml](https://github.com/kbuffardi/CodeWitUs/blob/primary/docker-compose.yml) **- /docker-compose.yaml**
@@ -20,6 +17,22 @@ Project details
 
 - [Gemfile](https://github.com/kbuffardi/CodeWitUs/blob/primary/Gemfile) - contains projects gems **- /Gemfile**
 - [package.json](https://github.com/kbuffardi/CodeWitUs/blob/primary/Gemfile) - contains dependencies - **/package.json**
+
+### Database
+
+- **[db/migrate](https://github.com/kbuffardi/CodeWitUs/tree/primary/db/migrate)** - contains migration files that describe the data structure of a database tables
+- [db/schema.rb](https://github.com/kbuffardi/CodeWitUs/blob/primary/db/schema.rb) - where the database schema is defined
+- [db/seeds.rb](https://github.com/kbuffardi/CodeWitUs/blob/primary/db/seeds.rb) - initial database data
+    
+    Interests that still do not have at least one video/tutorial
+    
+    - Interdisciplinary
+    - Fashion & Cosmetics
+    - Arts & Crafts
+    - Reading
+    - Relaxation
+    - Travel
+    - Animals
 
 ### Routes
 
@@ -42,7 +55,6 @@ Project details
     
     - View for controller - **/app/views/static/index.html.erb**
     - Test for controller - **/test/controllers/application_controller**
-
     
     | HTTP Verb | Path | Controller#Action | Purpose |
     | --- | --- | --- | --- |
@@ -54,7 +66,7 @@ Project details
     
     | HTTP Verb | Path | Controller#Action | Purpose |
     | --- | --- | --- | --- |
-    | POST | /interest | api#getInterest |  |
+    | GET | /interest | api#getInterest | Get videos and concepts related to this interest |
     | POST | /newinterest | api#newInterest |  |
     | POST | /clearinterest | api#clearInterest |  |
     | POST | /insertinterest | api#interestConcept |  |
@@ -67,6 +79,8 @@ Project details
     
     Creator Controller - **/app/controllers/creator_controller.rb**
     
+    - Test for controller - /test/controllers/manage_controller_test.rb
+    
     | HTTP Verb | Path | Controller#Action | Purpose |
     | --- | --- | --- | --- |
     | GET | /with/:userid | creator#profile |  |
@@ -76,17 +90,23 @@ Project details
     
     Manage Controller - **/app/controllers/manage_controller.rb**
     
+    - Test for controller - /test/controllers/manage_controller_test.rb
+    
     | HTTP Verb | Path | Controller#Action | Purpose |
     | --- | --- | --- | --- |
     | GET | /manage | manage#home |  |
     
     Sessions Controller - **/app/controllers/sessions_controllers.rb**
     
+    - Test for controller - /test/controllers/sessions_controller_test.rb
+    
     | HTTP Verb | Path | Controller#Action | Purpose |
     | --- | --- | --- | --- |
     | GET | /auth/:provider/callback | sessions#omniauth |  |
     
     User Controller - **/app/controllers/user_controllers.rb**
+    
+    - Test for controller - /test/controllers/user_controller_test.rb
     
     | HTTP Verb | Path | Controller#Action | Purpose |
     | --- | --- | --- | --- |
@@ -97,6 +117,8 @@ Project details
     | GET | /userError | user#userError |  |
     
     Video Controller - **/app/controllers/video_controller.rb**
+    
+    - Test for controller - /test/controllers/video_controller_test.rb
     
     | HTTP Verb | Path | Controller#Action | Purpose |
     | --- | --- | --- | --- |
