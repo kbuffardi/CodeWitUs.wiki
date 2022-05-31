@@ -6,6 +6,7 @@
 - [Database](#database)
 - [Rails MVC](#rails-mvc)
      - [Routes](#routes)
+- [Testing](#testing)
 - [Resources for Learning Rails](#resources-for-learning-rails)
 
 
