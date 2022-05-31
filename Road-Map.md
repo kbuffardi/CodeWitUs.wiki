@@ -69,17 +69,17 @@ get "video/home", to: "video#home"
 
 Ruby on Rails uses the **Model-View-Controller** (MVC) architectural pattern. The application is separated into the following components 
 
-### Controllers - [app/controllers](https://github.com/kbuffardi/CodeWitUs/tree/primary/app/controllers)
+> ### Controllers - [app/controllers](https://github.com/kbuffardi/CodeWitUs/tree/primary/app/controllers)
 
-A controller handles a web request from the user.
+> A controller handles a web request from the user.
 
-### Models - [app/models](https://github.com/kbuffardi/CodeWitUs/tree/primary/app/models)
+> ### Models - [app/models](https://github.com/kbuffardi/CodeWitUs/tree/primary/app/models)
 
-Models are Ruby classes. They interact with the database, store and validate data
+> Models are Ruby classes. They interact with the database, store and validate data
 
-### Views - [app/views](https://github.com/kbuffardi/CodeWitUs/tree/primary/app/views)
+> ### Views - [app/views](https://github.com/kbuffardi/CodeWitUs/tree/primary/app/views)
 
-Views handle the user interface which is rendered and sent back to the client for the browser to display
+> Views handle the user interface which is rendered and sent back to the client for the browser to display
 
 Application Controller - /app/controllers/application_controller.rb
 
