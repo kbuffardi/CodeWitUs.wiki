@@ -49,7 +49,7 @@ Tests that models validate as they should and that all methods work.
 
 ### How to Generate Tests
 
-How to generate a unit test
+**How to generate a unit test**
 
 Unit Tests are automatically generated when controllers are generated with the file format **/test/fixtures/<controllerName>_test.rb**
 
@@ -70,7 +70,7 @@ Asserts that the response is one of the following types:
 - :missing - Status code was 404
 - :error - Status code was in the 500-599 range
 
-How to generate a system test ****
+**How to generate a system test**
 
 `rails generate system_test <testName>`
 
