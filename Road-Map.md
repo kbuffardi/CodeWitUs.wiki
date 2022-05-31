@@ -81,6 +81,9 @@ Ruby on Rails uses the **Model-View-Controller** (MVC) architectural pattern. T
 
 > Views handle the user interface which is rendered and sent back to the client for the browser to display
 
+
+###Code w/us MVCs
+
 Application Controller - /app/controllers/application_controller.rb
 
 - View for controller - **/app/views/static/index.html.erb**
