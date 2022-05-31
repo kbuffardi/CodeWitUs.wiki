@@ -157,6 +157,10 @@ Video Controller - **/app/controllers/video_controller.rb**
 | GET | /video/home | video#home |  |
 | GET | /tutorials | video#list |  |
 
+## Testing
+
+Fixture Files - [/test/fixtures](https://github.com/kbuffardi/CodeWitUs/tree/primary/test/fixtures)
+Fixture files in Ruby serve as a dummy database. In cases where tests use queries, it will pull from or manipulate the data defined by .yml files in the **/test/fixtures** folder
 
 ## Resources for Learning Rails
 
