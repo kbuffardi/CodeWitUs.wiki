@@ -5,7 +5,7 @@
 > - [Project Details](#project-details)
 - [Database](#database)
 - [Routes](#routes)
-- [Rails MVC (Model-View-Controller)](#rails-mvc)
+- [Rails MVC](#rails-mvc)
 - [Resources for Learning Rails](#resources-for-learning-rails)
 
 
