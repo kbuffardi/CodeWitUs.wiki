@@ -75,7 +75,7 @@ A controller handles a web request from the user.
 
 ### Models - [app/models](https://github.com/kbuffardi/CodeWitUs/tree/primary/app/models)
 
-Models ****are Ruby classes. They interact with the database, store and validate data
+Models are Ruby classes. They interact with the database, store and validate data
 
 ### Views - [app/views](https://github.com/kbuffardi/CodeWitUs/tree/primary/app/views)
 
