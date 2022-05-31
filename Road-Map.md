@@ -17,40 +17,25 @@
     
 - [Docker-compose.yml](https://github.com/kbuffardi/CodeWitUs/blob/primary/docker-compose.yml) config file for Docker Compose that allows to deploy, combine, and configure multiple Docker containers at the same time
     
-- [entrypoint.sh](https://github.com/kbuffardi/CodeWitUs/blob/primary/entrypoint.sh)
+- [entrypoint.sh](https://github.com/kbuffardi/CodeWitUs/blob/primary/entrypoint.sh) instruction that is used to specify the executable which should run when a container is started from a Docker image
     
-    instruction that is used to specify the executable which should run when a container is started from a Docker image
-    
-- [tabularasa.sh](https://github.com/kbuffardi/CodeWitUs/blob/primary/tabularasa.sh)
-    
-    script for removing db backup and moves existing **/[tabularasa.sh](https://github.com/ihernandez4466/CodeWitUs/blob/primary/tabularasa.sh)** 
+- [tabularasa.sh](https://github.com/kbuffardi/CodeWitUs/blob/primary/tabularasa.sh) script for removing db backup and moves existing **/[tabularasa.sh](https://github.com/ihernandez4466/CodeWitUs/blob/primary/tabularasa.sh)** 
     
 
 ### Project Details
 
-- [Gemfile](https://github.com/kbuffardi/CodeWitUs/blob/primary/Gemfile)
+- [Gemfile](https://github.com/kbuffardi/CodeWitUs/blob/primary/Gemfile) contains projects gems required to execute associated Ruby code
     
-    contains projects gems required to execute associated Ruby code
-    
-- [package.json](https://github.com/kbuffardi/CodeWitUs/blob/primary/Gemfile)
-    
-    contains project dependencies
+- [package.json](https://github.com/kbuffardi/CodeWitUs/blob/primary/Gemfile) contains project dependencies
   
 
 ## Database
 
-- **[db/migrate](https://github.com/kbuffardi/CodeWitUs/tree/primary/db/migrate)**
+- **[db/migrate](https://github.com/kbuffardi/CodeWitUs/tree/primary/db/migrate)** contains migration files that describe the data structure of database tables
     
-    contains migration files that describe the data structure of database tables
+- [db/schema.rb](https://github.com/kbuffardi/CodeWitUs/blob/primary/db/schema.rb) where the database schema is defined 
     
-- [db/schema.rb](https://github.com/kbuffardi/CodeWitUs/blob/primary/db/schema.rb)
-    
-    where the database schema is defined 
-    
-- [db/seeds.rb](https://github.com/kbuffardi/CodeWitUs/blob/primary/db/seeds.rb)
-    
-    initial database data 
-    
+- [db/seeds.rb](https://github.com/kbuffardi/CodeWitUs/blob/primary/db/seeds.rb) initial database data 
 
 ****Interests that still do not have at least one video/tutorial****
 
