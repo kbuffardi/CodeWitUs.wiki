@@ -1,16 +1,15 @@
 # Navigating through Code w/us
 
-##### Table of Contents 
+<hr>
 
-[Root Directory Files](#Root Directory Files) 
-> [CI/CD](#CI/CD)
-> [Project Details](#Project Details)
-[Database](#Database)
-[Routes](#Routes)
-[Rails MVC (Model-View-Controller)](#Rails MVC (Model-View-Controller))
-[Resources for Learning Rails](#Resources for Learning Rails)
+- [Root Directory Files](#root-directory-files) 
+> - [CI/CD](#ci/cd)
+> - [Project Details](#project-details)
+- [Database](#database)
+- [Routes](#routes)
+- [Rails MVC (Model-View-Controller)](#rails-mvc)
+- [Resources for Learning Rails](#resources-for-learning-rails)
 
----
 
 ## Root Directory Files
 
@@ -42,9 +41,7 @@
 - [package.json](https://github.com/kbuffardi/CodeWitUs/blob/primary/Gemfile)
     
     contains project dependencies
-    
-
----
+  
 
 ## Database
 
@@ -71,8 +68,6 @@
 - Travel
 - Animals
 
----
-
 ## Routes
 
 - [routes.rb](https://github.com/kbuffardi/CodeWitUs/blob/primary/config/routes.rb) contains the application’s route **- /config/routes.rb**
@@ -90,7 +85,6 @@ get "video/home", to: "video#home"
 - `video/home` is the HTTP URL path
 - `video#home` is the controller action so the request is dispatched to the **video** controller’s **home** action
 
----
 
 ## Rails MVC (Model-View-Controller)
 
@@ -182,9 +176,8 @@ Video Controller - **/app/controllers/video_controller.rb**
 | GET | /video/home | video#home |  |
 | GET | /tutorials | video#list |  |
 
----
 
-## **Resources for Learning Rails**
+## Resources for Learning Rails
 
 1. Ruby On Rails In 60 Minutes - [https://www.youtube.com/watch?v=pPy0GQJLZUM&t=2474s](https://www.youtube.com/watch?v=pPy0GQJLZUM&t=2474s)
 2. Ruby On Rails Crash Course 2020 - [https://www.youtube.com/watch?v=B3Fbujmgo60](https://www.youtube.com/watch?v=B3Fbujmgo60)
