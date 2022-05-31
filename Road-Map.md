@@ -1,11 +1,11 @@
 # Navigating through Code w/us
 
 - [Root Directory Files](#root-directory-files) 
-> - [CI/CD](#ci/cd)
-> - [Project Details](#project-details)
+ - [CI/CD](#ci/cd)
+ - [Project Details](#project-details)
 - [Database](#database)
-- [Routes](#routes)
 - [Rails MVC](#rails-mvc)
+ - [Routes](#routes)
 - [Resources for Learning Rails](#resources-for-learning-rails)
 
 
@@ -47,7 +47,23 @@
 - Travel
 - Animals
 
-## Routes
+## Rails MVC
+
+Ruby on Rails uses the **Model-View-Controller** (MVC) architectural pattern. The application is separated into the following components 
+
+ ### Controllers - [app/controllers](https://github.com/kbuffardi/CodeWitUs/tree/primary/app/controllers)
+
+ A controller handles a web request from the user.
+
+ ### Models - [app/models](https://github.com/kbuffardi/CodeWitUs/tree/primary/app/models)
+
+ Models are Ruby classes. They interact with the database, store and validate data
+
+ ### Views - [app/views](https://github.com/kbuffardi/CodeWitUs/tree/primary/app/views)
+
+ Views handle the user interface which is rendered and sent back to the client for the browser to display
+
+### Routes
 
 - [routes.rb](https://github.com/kbuffardi/CodeWitUs/blob/primary/config/routes.rb) contains the application’s route **- /config/routes.rb**
 
@@ -65,24 +81,6 @@ get "video/home", to: "video#home"
 - `video#home` is the controller action so the request is dispatched to the **video** controller’s **home** action
 
 
-## Rails MVC
-
-Ruby on Rails uses the **Model-View-Controller** (MVC) architectural pattern. The application is separated into the following components 
-
-> ### Controllers - [app/controllers](https://github.com/kbuffardi/CodeWitUs/tree/primary/app/controllers)
-
-> A controller handles a web request from the user.
-
-> ### Models - [app/models](https://github.com/kbuffardi/CodeWitUs/tree/primary/app/models)
-
-> Models are Ruby classes. They interact with the database, store and validate data
-
-> ### Views - [app/views](https://github.com/kbuffardi/CodeWitUs/tree/primary/app/views)
-
-> Views handle the user interface which is rendered and sent back to the client for the browser to display
-
-
-### Breakdown
 
 Application Controller - /app/controllers/application_controller.rb
 
