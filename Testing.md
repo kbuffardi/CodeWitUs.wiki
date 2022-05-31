@@ -87,7 +87,7 @@ test "visiting a url" do
 end
 ```
 
-###More details and Examples in References
+### More details and Examples in References
 
 ## Fixtures - **[/test/fixtures](https://github.com/kbuffardi/CodeWitUs/tree/primary/test/fixtures)**
 
