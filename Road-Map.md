@@ -13,13 +13,9 @@
 
 ### CI/CD
 
-- [Dockerfile](https://github.com/kbuffardi/CodeWitUs/blob/primary/Dockerfile)
+- [Dockerfile](https://github.com/kbuffardi/CodeWitUs/blob/primary/Dockerfile) contains all commands, in order, needed to build a given image
     
-    contains all commands, in order, needed to build a given image
-    
-- [Docker-compose.yml](https://github.com/kbuffardi/CodeWitUs/blob/primary/docker-compose.yml)
-    
-    config file for Docker Compose that allows to deploy, combine, and configure multiple Docker containers at the same time
+- [Docker-compose.yml](https://github.com/kbuffardi/CodeWitUs/blob/primary/docker-compose.yml) config file for Docker Compose that allows to deploy, combine, and configure multiple Docker containers at the same time
     
 - [entrypoint.sh](https://github.com/kbuffardi/CodeWitUs/blob/primary/entrypoint.sh)
     
