@@ -65,7 +65,7 @@ get "video/home", to: "video#home"
 - `video#home` is the controller action so the request is dispatched to the **video** controller’s **home** action
 
 
-## Rails MVC (Model-View-Controller)
+## Rails MVC
 
 Ruby on Rails uses the **Model-View-Controller** (MVC) architectural pattern. The application is separated into the following components 
 
