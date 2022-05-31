@@ -13,29 +13,29 @@
 
 ### CI/CD
 
-- [Dockerfile](https://github.com/kbuffardi/CodeWitUs/blob/primary/Dockerfile) contains all commands, in order, needed to build a given image
+ [Dockerfile](https://github.com/kbuffardi/CodeWitUs/blob/primary/Dockerfile) contains all commands, in order, needed to build a given image
     
-- [Docker-compose.yml](https://github.com/kbuffardi/CodeWitUs/blob/primary/docker-compose.yml) config file for Docker Compose that allows to deploy, combine, and configure multiple Docker containers at the same time
+ [Docker-compose.yml](https://github.com/kbuffardi/CodeWitUs/blob/primary/docker-compose.yml) config file for Docker Compose that allows to deploy, combine, and configure multiple Docker containers at the same time
     
-- [entrypoint.sh](https://github.com/kbuffardi/CodeWitUs/blob/primary/entrypoint.sh) instruction that is used to specify the executable which should run when a container is started from a Docker image
+ [entrypoint.sh](https://github.com/kbuffardi/CodeWitUs/blob/primary/entrypoint.sh) instruction that is used to specify the executable which should run when a container is started from a Docker image
     
-- [tabularasa.sh](https://github.com/kbuffardi/CodeWitUs/blob/primary/tabularasa.sh) script for removing db backup and moves existing **/[tabularasa.sh](https://github.com/ihernandez4466/CodeWitUs/blob/primary/tabularasa.sh)** 
+ [tabularasa.sh](https://github.com/kbuffardi/CodeWitUs/blob/primary/tabularasa.sh) script for removing db backup and moves existing **/[tabularasa.sh](https://github.com/ihernandez4466/CodeWitUs/blob/primary/tabularasa.sh)** 
     
 
 ### Project Details
 
-- [Gemfile](https://github.com/kbuffardi/CodeWitUs/blob/primary/Gemfile) contains projects gems required to execute associated Ruby code
+ [Gemfile](https://github.com/kbuffardi/CodeWitUs/blob/primary/Gemfile) contains projects gems required to execute associated Ruby code
     
-- [package.json](https://github.com/kbuffardi/CodeWitUs/blob/primary/Gemfile) contains project dependencies
+ [package.json](https://github.com/kbuffardi/CodeWitUs/blob/primary/Gemfile) contains project dependencies
   
 
 ## Database
 
-- **[db/migrate](https://github.com/kbuffardi/CodeWitUs/tree/primary/db/migrate)** contains migration files that describe the data structure of database tables
+ **[db/migrate](https://github.com/kbuffardi/CodeWitUs/tree/primary/db/migrate)** contains migration files that describe the data structure of database tables
     
-- [db/schema.rb](https://github.com/kbuffardi/CodeWitUs/blob/primary/db/schema.rb) where the database schema is defined 
+ [db/schema.rb](https://github.com/kbuffardi/CodeWitUs/blob/primary/db/schema.rb) where the database schema is defined 
     
-- [db/seeds.rb](https://github.com/kbuffardi/CodeWitUs/blob/primary/db/seeds.rb) initial database data 
+ [db/seeds.rb](https://github.com/kbuffardi/CodeWitUs/blob/primary/db/seeds.rb) initial database data 
 
 ****Interests that still do not have at least one video/tutorial****
 
@@ -65,9 +65,9 @@ Ruby on Rails uses the **Model-View-Controller** (MVC) architectural pattern. T
 
 ### Routes
 
-- [routes.rb](https://github.com/kbuffardi/CodeWitUs/blob/primary/config/routes.rb) contains the application’s route **- /config/routes.rb**
+ [routes.rb](https://github.com/kbuffardi/CodeWitUs/blob/primary/config/routes.rb) contains the application’s route **- /config/routes.rb**
 
-How routes are defined in ruby on rails (Reference in Resources)
+How routes are defined in ruby on rails (Reference in [Resources](#resources-for-learning-rails))
 
 ```ruby
 #code w/us 
