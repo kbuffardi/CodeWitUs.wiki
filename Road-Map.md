@@ -1,11 +1,11 @@
 # Navigating through Code w/us
 
 - [Root Directory Files](#root-directory-files) 
- - [CI/CD](#ci/cd)
- - [Project Details](#project-details)
+     - [CI/CD](#ci/cd)
+     - [Project Details](#project-details)
 - [Database](#database)
 - [Rails MVC](#rails-mvc)
- - [Routes](#routes)
+     - [Routes](#routes)
 - [Resources for Learning Rails](#resources-for-learning-rails)
 
 
