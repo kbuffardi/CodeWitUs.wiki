@@ -1,7 +1,5 @@
 # Navigating through Code w/us
 
-<hr>
-
 - [Root Directory Files](#root-directory-files) 
 > - [CI/CD](#ci/cd)
 > - [Project Details](#project-details)
